@@ -1,0 +1,114 @@
+.navbar-custom {
+    background: linear-gradient(to bottom, #8B6F47 0%, #6B5846 100%);
+    height: 13vh;
+}
+
+.navbar-customs {
+    background: linear-gradient(to bottom, #6B5846 100%, #8B6F47 0%);
+    height: 5vh;
+}
+
+.search-bar {
+    width: 500px;
+    border: none;
+}
+
+.sofa-img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.sofa-thumb {
+    width: 60px;
+    height: 40px;
+    object-fit: cover;
+    border: 1px solid #ccc;
+    margin-right: 8px;
+}
+
+.rating-bar {
+    height: 10px;
+    background-color: #ffc107;
+}
+
+.overview-tabs {
+    border-bottom: 2px solid #eee;
+}
+
+.overview-tabs .nav-link.active {
+    color: #ff6600;
+    border-bottom: 3px solid #ff6600;
+}
+
+.listing{
+    background-color: rgb(249, 213, 199);
+}
+.cards-container {
+  display: flex;
+  gap: 25px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+  width: 1500px;
+  height: 450px;
+
+}
+.card {
+  margin-top: 40px;
+  position: relative;
+  width: 280px;
+  height: 380px;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #fff;
+  transition: transform 0.3s ease;
+  box-shadow: 0 14px 8px rgba(71, 68, 68, 0.5);
+
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.card-hover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: 0.4s;
+  text-align: center;
+}
+
+.card-hover p {
+  font-size: 12px;
+}
+
+.card-hover img {
+  width: 200px;
+  height: 150px;
+}
+
+.card:hover .card-hover {
+  opacity: 1;
+}
+.btn-apple {
+  border: solid 1px brown;
+  background-color: rgb(249, 114, 3);
+  color: #fff;
+  border-radius: 0 10px 0 10px;
+  box-shadow: 0 14px 8px rgba(71, 68, 68, 0.5);
+}

@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furniture-Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="filter.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container-fluid bg-dark">
+    <div class="d-flex  mx-5 justify-content-between">
+      <p class="fw-bold text-white">"Summer Sale is live":get 50% on hundred of products </p>
+      <p class="fw-bold text-white"><i class='bx bx-phone-call'></i>+91 9567787553 |<a href="track.html"><i class='bx bxs-truck text-white'></i> <span class="text-white">Track Order</span>
+       </a>  | <a href="faq.html"><i class='bx bx-info-circle text-white'></i> <span class="text-white">Help Center</span></a> </p>
+    </div>
+  </div>
+
+    <nav class="navbar navbar-custom navbar-expand-lg py-2">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fs-3 fw-bold"><img src="images/logo.png" class="img-fluid w-25" alt="logo"><span
+                    class="text-warning fs-4">Woodloom studio</span></a>
+
+            <form class="d-flex me-auto search-bar">
+                <div class="input-group">
+                    <span class="input-group-text bg-white border-end-0">
+                        <i class="bi bi-search text-muted"></i>
+                    </span>
+                    <input type="text" class="form-control border-start-0 ps-0"
+                        placeholder="Search Products & Colors and More" aria-label="Search">
+                </div>
+            </form>
+
+            <div class="d-flex me-5 gap-5">
+                <a href="category.html" class="icon-btn">
+                    <i class='bx bx-store mt-2  fs-3 text-white '></i> </a>
+                <a href="#" class="icon-btn">
+                    <i class="bi bi-heart fs-3  text-white "></i>
+                </a>
+                <a href="addtocart.html" class="icon-btn">
+                    <i class="bi bi-cart3 fs-3  text-white"></i>
+                </a>
+                <a href="personal.html" class="icon-btn">
+                    <i class="bi bi-person-circle fs-3  text-white"></i>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <nav class="navbar navbar-customs navbar-expand-lg bg-white border-bottom">
+        <div class="container-fluid px-4">
+            <div class="collapse navbar-collapse justify-content-center">
+                <ul class="navbar-nav fs-5 gap-5">
+                    <li class="nav-item ">
+                        <a class="nav-link text-white   fw-bold" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link  text-white  fw-bold" href="overview.html">Categories</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white   fw-bold" href="custom.html">Customize</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link   text-white   fw-bold" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link  text-white   fw-bold" href="about.html">About Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container-fluid py-3 px-4">
+        <nav aria-label="breadcrumb" class="breadcrumb-custom">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a href="category.html"
+                        class="text-decoration-none text-dark">Categories</a></li>
+                <li class="breadcrumb-item active fw-bold" aria-current="page">Customize-filter</li>
+            </ol>
+        </nav>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <!-- Sidebar Filter -->
+            <div class="col-lg-3 col-md-4 sidebar">
+                <h5 class="mb-4">Furniture &gt; Cushion &gt; Categories</h5>
+
+                <!-- Categories Filter -->
+                <div class="filter-section">
+                    <h6>Categories Filter</h6>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="category" id="all" checked>
+                        <label class="form-check-label" for="all">All</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="category" id="chairs">
+                        <label class="form-check-label" for="chairs">Chairs</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="category" id="tables">
+                        <label class="form-check-label" for="tables">Table and Sofas</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="category" id="lamps">
+                        <label class="form-check-label" for="lamps">Table and Lamp</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="category" id="cushions">
+                        <label class="form-check-label" for="cushions">Cushions</label>
+                    </div>
+                </div>
+
+                <!-- Wood Type -->
+                <div class="filter-section">
+                    <h6>Wood Type</h6>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="teak">
+                        <label class="form-check-label" for="teak">Teak (JUNGLE)</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="mahogany">
+                        <label class="form-check-label" for="mahogany">MAHOGANY</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="walnut">
+                        <label class="form-check-label" for="walnut">WALNUT</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="cherry">
+                        <label class="form-check-label" for="cherry">CHERRY WOOD</label>
+                    </div>
+                </div>
+
+                <!-- Unique Type -->
+                <div class="filter-section">
+                    <h6>Unique Type</h6>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="modular">
+                        <label class="form-check-label" for="modular">MODULAR</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="recliners">
+                        <label class="form-check-label" for="recliners">RECLINERS</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="sofacum">
+                        <label class="form-check-label" for="sofacum">SOFA CUM BED</label>
+                    </div>
+                </div>
+
+                <!-- Finish Options -->
+                <div class="filter-section">
+                    <h6>Finish Options</h6>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="polished">
+                        <label class="form-check-label" for="polished">POLISHED</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="lacquered">
+                        <label class="form-check-label" for="lacquered">LACQUERED</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="painted">
+                        <label class="form-check-label" for="painted">PAINTED</label>
+                    </div>
+                </div>
+
+                <!-- Fabric Options -->
+                <div class="filter-section">
+                    <h6>Fabric Options</h6>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="cotton">
+                        <label class="form-check-label" for="cotton">COTTON</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="velvet">
+                        <label class="form-check-label" for="velvet">VELVET</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="leather">
+                        <label class="form-check-label" for="leather">LEATHER</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="linen">
+                        <label class="form-check-label" for="linen">LINEN</label>
+                    </div>
+                </div>
+
+                <!-- Color -->
+                <div class="filter-section">
+                    <h6>Color</h6>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="beige">
+                        <label class="form-check-label" for="beige">BEIGE</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="brown">
+                        <label class="form-check-label" for="brown">BROWN</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="grey">
+                        <label class="form-check-label" for="grey">GREY</label>
+                    </div>
+                </div>
+
+                <!-- Price Range -->
+                <div class="filter-section">
+                    <h6>Price Range</h6>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="price" id="under1000" checked>
+                        <label class="form-check-label" for="under1000">Under ₹1000</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="price" id="1000-2500">
+                        <label class="form-check-label" for="1000-2500">₹1000 - ₹2500</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="price" id="2500-5000">
+                        <label class="form-check-label" for="2500-5000">₹2500 - ₹5000</label>
+                    </div>
+                </div>
+
+                <button class="btn-apply">Apply</button>
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-lg-9 col-md-8 main-content">
+                <!-- Customer Categories -->
+                <div class="mb-5">
+                    <div class="section-title">
+                        <span class="orange-dot"></span>
+                        <span>Customoze filter</span>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <div class="product-card">
+                                <img src="images/sn-s-214-2--500x500.webp" alt="Oak" class="product-image">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="teak">
+                                    <label class="form-check-label" for="teak">Wooden Sofa</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <div class="product-card">
+                                <img src="images/42d44dcb-0db4-452f-b857-7fee2fba464e_1.de28d20662d70ecf29042dee1b4aed93.webp"
+                                    alt="All" class="product-image">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="teak">
+                                    <label class="form-check-label" for="teak">Fabric Sofa</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <div class="product-card">
+                                <img src="images/sleepyhead_sectional_sofa.webp" alt="Teak" class="product-image">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="teak">
+                                    <label class="form-check-label" for="teak">3+1+1 Sofa</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-6 col-md-4 col-lg-2">
+                            <div class="product-card">
+                                <img src="images/LS10007365.webp" alt="Sheesham" class="product-image">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="teak">
+                                    <label class="form-check-label" for="teak">3 Seater Sofa</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="product-card">
+                                <img src="images/living.avif" alt="Oak (JUNGLE)" class="product-image">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="teak">
+                                    <label class="form-check-label" for="teak">2 Seater Sofa</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="product-card">
+                                <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=300&h=300&fit=crop"
+                                    alt="MAHOGANY" class="product-image">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="teak">
+                                    <label class="form-check-label" for="teak">1 Seater Sofa</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wood Type -->
+                <div class="mb-5">
+                    <div class="section-title">
+                        <span class="orange-dot"></span>
+                        <span>Wood Type</span>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="product-card">
+                            <img src="images/Wood-Types-Banner-2000x1000-1.jpg" alt="WALNUT" class="product-image">
+                            <div class="product-label">Pine Wood</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Unique Type -->
+                <div class="mb-5">
+                    <div class="section-title">
+                        <span class="orange-dot"></span>
+                        <span>Unique Type</span>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="product-card">
+                                <img src="images/luxury-furniture.jpg" alt="MODULAR" class="product-image">
+                                <div class="product-label">MODULAR</div>
+                            </div>
+                            <div class="product-card">
+                                <img src="images/2676-LSECTA-Beckham-FA21.webp" alt="MODULAR" class="product-image">
+                                <div class="product-label">MODULAR</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Finish Options -->
+                <div class="mb-5">
+                    <div class="section-title">
+                        <span class="orange-dot"></span>
+                        <span>Finish Options</span>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="product-card">
+                                <img src="images/sofa-cum-bed-1024x1024 (1).jpg" alt="POLISHED" class="product-image">
+                                <div class="product-label">POLISHED</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Fabric Options -->
+                <div class="mb-5">
+                    <div class="section-title">
+                        <span class="orange-dot"></span>
+                        <span>Fabric Options</span>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-6 col-md-4 col-lg-3">
+                            <div class="product-card">
+                                <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=300&h=300&fit=crop"
+                                    alt="COTTON" class="product-image">
+                                <div class="product-label">COTTON</div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Color -->
+                <div class="mb-5">
+                    <div class="section-title">
+                        <span class="orange-dot"></span>
+                        <span>Color</span>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-4 col-md-3 col-lg-2 text-center">
+                            <div class="color-option mx-auto" style="background-color: #1e3a8a;"></div>
+                            <div class="color-label">Navy Blue</div>
+                        </div>
+                        <div class="col-4 col-md-3 col-lg-2 text-center">
+                            <div class="color-option mx-auto" style="background-color: #10b981;"></div>
+                            <div class="color-label">Emerald Green</div>
+                        </div>
+                        <div class="col-4 col-md-3 col-lg-2 text-center">
+                            <div class="color-option mx-auto" style="background-color: #f59e0b;"></div>
+                            <div class="color-label">Golden Yellow</div>
+                        </div>
+                        <div class="col-4 col-md-3 col-lg-2 text-center">
+                            <div class="color-option mx-auto" style="background-color: #6b7280;"></div>
+                            <div class="color-label">Stone Grey</div>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="text-center ">
+                    <a href=""><button class="btn btn-orange fw-bold fs-5 px-5 py-2">Order Now</button></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <footer class="bg-black text-white pt-5">
+        <div class="container pb-2">
+            <div class="row mb-4 align-items-start">
+                <div class="col-md-3 mb-4 mb-md-0">
+                    <img src="images/logo-removebg-preview.png" alt="Woodloom Studio Logo" class="me-2"
+                        style="border-radius: 12px;">
+                    <p class="fs-5 fw-bold" style="color:#ffb037;">Woodloom Studio</p>
+                </div>
+                <div class="col-md-3 mb-3 mb-md-0">
+                    <h6 class="fw-bold mb-3">Our Company</h6>
+                    <ul class="list-unstyled lh-lg">
+                        <li><a href="#" class="text-white text-decoration-none">Categories</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Customize</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-3 mb-md-0">
+                    <h6 class="fw-bold mb-3">Policy</h6>
+                    <ul class="list-unstyled lh-lg">
+                        <li><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Shipping Policy</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Terms &amp; Conditions</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="fw-bold mb-3">Contact Info</h6>
+                    <ul class="list-unstyled lh-lg small mb-0">
+                        <li>
+                            <i class="fa fa-building me-2 text-warning"></i>Woodloom Studio FURNITURE PRIVATE
+                            LIMITED<br>Ajmer
+                            road,<br>Jaipur, Rajasthan, 302026
+                        </li>
+                        <li><i class="fa fa-phone me-2 text-warning"></i>+91 9876543234</li>
+                        <li><i class="fa fa-envelope me-2 text-warning"></i>woodloom@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="py-2 rounded-5" style="background-color: rgb(249, 114, 3);">
+            <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+                <span class="fw-bold">Woodloom Studio@</span>
+                <div class="d-flex align-items-center mt-2 mt-md-0">
+                    <span class="me-2 fw-bold">Follow Us :</span>
+                    <a href="#" class="text-dark bg-white me-2"><i class='bx bxl-instagram-alt'></i></a>
+                    <a href="#" class="text-dark bg-white me-2"><i class='bx bxl-facebook-square'></i></a>
+                    <a href="#" class="text-dark bg-white me-2"><i class='bx bxl-twitter'></i></a>
+                    <a href="#" class="text-dark bg-white"><i class='bx bxl-youtube'></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

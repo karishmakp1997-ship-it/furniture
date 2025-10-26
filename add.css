@@ -1,0 +1,83 @@
+.navbar-custom {
+    background: linear-gradient(to bottom, #8B6F47 0%, #6B5846 100%);
+    height: 13vh;
+}
+
+.navbar-customs {
+    background: linear-gradient(to bottom, #6B5846 100%, #8B6F47 0%);
+    height: 5vh;
+}
+
+.search-bar {
+    width: 500px;
+    border: none;
+}
+
+body {
+    background-color: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.table-header {
+    background-color: rgb(230, 122, 21)!important;
+    color: white;
+}
+.rounded{
+    width: 60px;
+}
+.quantity-control button {
+    background-color: orange;
+    border: none;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.quantity-control input {
+    width: 40px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.coupon-section input {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 6px 10px;
+}
+
+.btn-apply {
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 15px;
+}
+
+.btn-apply:hover {
+    background-color: darkorange;
+}
+
+.btn-buy {
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 30px;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.btn-buy:hover {
+    background-color: darkorange;
+}
+
+.delete-link {
+    color: #000;
+    text-decoration: none;
+}
+
+.delete-link:hover {
+    color: red;
+}

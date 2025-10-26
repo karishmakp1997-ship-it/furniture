@@ -1,0 +1,129 @@
+.navbar-dark .navbar-nav .nav-link {
+  color: #fff !important;
+}
+
+.hero {
+  background: url("images/chair.webp") no-repeat center center/cover;
+  position: relative;
+  height: 100vh;
+  color: #fff !important;
+  opacity: 1 !important;
+}
+
+.hero::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.btn-apple {
+  border: solid 1px brown;
+  background-color: rgb(249, 114, 3);
+  color: #fff;
+  border-radius: 0 10px 0 10px;
+  box-shadow: 0 14px 8px rgba(71, 68, 68, 0.5);
+}
+
+.smug {
+  box-shadow: 0 8px 15px rgba(70, 65, 65, 0.5);
+  width: 150px;
+  height: 145px;
+
+}
+
+.picks-container {
+  display: flex;
+  display: wrap;
+  justify-content: center;
+  gap: 60px;
+}
+
+.pick-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cards-container {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  margin-top: 25px;
+  flex-wrap: wrap;
+  background-color: rgb(250, 222, 180);
+  width: 1500px;
+  height: 450px;
+
+}
+
+.card {
+  margin-top: 40px;
+  position: relative;
+  width: 280px;
+  height: 380px;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #fff;
+  transition: transform 0.3s ease;
+  box-shadow: 0 14px 8px rgba(71, 68, 68, 0.5);
+
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.card-hover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: 0.4s;
+  text-align: center;
+}
+
+.card-hover p {
+  font-size: 12px;
+}
+
+.card-hover img {
+  width: 200px;
+  height: 150px;
+}
+
+.card:hover .card-hover {
+  opacity: 1;
+}
+.review-card {
+  background-color: #fcd7bd;
+  border-radius: 20px;
+  height: auto;
+  font-size: 20px;
+  box-shadow: 0 5px 10px 4px rgba(71, 68, 68, 0.5);
+}
+.review-img {
+  width: 100px;
+  height: 100px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.star {
+  color: #fbbf24;
+  font-size: 35px;
+}
